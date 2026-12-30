@@ -1,0 +1,2 @@
+match_key,product_name,median_sold_price,sold_count,average_sold_price,source,checked_date
+EXAMPLE-MODEL-123,Example cordless drill,79.99,12,82.50,eBay,2026-12-30

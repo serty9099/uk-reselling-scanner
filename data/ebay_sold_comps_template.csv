@@ -1,2 +1,2 @@
-match_key ,sold_title,sold_price,shipping_charged,sold_date
+match_key,sold_title,sold_price,shipping_charged,sold_date
 EXAMPLE-MODEL-123,Example cordless drill,79.99,12,82.50,eBay,2026-12-30

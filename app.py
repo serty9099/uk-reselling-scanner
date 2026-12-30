@@ -128,7 +128,7 @@ if retail is not None and sold is not None:
     st.subheader("Review before buying")
     st.warning("A product is only a lead, not a guaranteed sale. Check exact model/GTIN, condition, pack size, sold dates, seller competition, returns, collection/delivery, and category-specific fees before purchasing.")
     st.caption("This version does not automatically scrape retailer sites or eBay. It analyses permitted exports and CSV data you provide.")
-elif retailer is not None or sold is not None:
+elif retail is not None or sold is not None:
     st.info("Upload both CSV files to generate the ranked dashboard.")
 else:
     st.info("Upload the two CSV files to start. Example CSVs are included in the project ZIP.")

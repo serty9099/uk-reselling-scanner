@@ -1,0 +1,4 @@
+match_key,sold_title,sold_price,sold_date,condition,shipping_charged,source_url
+EXAMPLE-MODEL-123,Example cordless drill model 123,79.99,2026-12-20,New,4.50,https://www.ebay.co.uk/
+EXAMPLE-MODEL-123,Example cordless drill model 123,74.99,2026-12-18,New,4.50,https://www.ebay.co.uk/
+EXAMPLE-MODEL-123,Example cordless drill model 123,82.00,2026-12-15,New,0.00,https://www.ebay.co.uk/
